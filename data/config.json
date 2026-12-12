@@ -1,0 +1,21 @@
+{
+  "title": "Indian Developer Resumes",
+  "purpose": "Consent-based, redacted examples for technical resume learning; standalone launch under review.",
+  "kind": "resumes",
+  "categories": [
+    "Student",
+    "Early career",
+    "Experienced",
+    "Career transition"
+  ],
+  "metadata_fields": [
+    "consent",
+    "redaction_review",
+    "affiliation_evidence",
+    "role_scope",
+    "editorial_teardown",
+    "removal_process",
+    "evidence_class"
+  ],
+  "launch_gate": "10 opt-in examples feasibility gate; no standalone launch without approval"
+}
